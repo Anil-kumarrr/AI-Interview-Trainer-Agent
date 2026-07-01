@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Environment
+.env
+
+# Streamlit
+.streamlit/
+
+# VS Code
+.vscode/
+
+# Generated files
+Interview_Report.pdf
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,5 @@
+streamlit
+PyMuPDF
+ibm-watsonx-ai
+python-dotenv
+reportlab
