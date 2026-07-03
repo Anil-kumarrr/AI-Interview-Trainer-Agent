@@ -111,7 +111,7 @@ with st.container(border=True):
 
     if st.button("Test IBM Granite"):
 
-        with st.spinner("Connecting to Gemini..."):
+        with st.spinner("Connecting to Granite..."):
 
             try:
 

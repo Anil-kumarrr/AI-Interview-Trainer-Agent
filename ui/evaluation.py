@@ -13,6 +13,22 @@ def show_evaluation(answers):
 
     if st.button("📊 Evaluate My Answers"):
 
+        # Check for empty answers
+        empty_questions = []
+
+        for i, answer in enumerate(answers, start=1):
+
+            if answer.strip() == "":
+                empty_questions.append(str(i))
+
+        if empty_questions:
+
+            st.warning(
+                f"⚠️ Please answer Question(s): {', '.join(empty_questions)} before evaluation."
+            )
+
+            return
+
         evaluation_prompt = f"""
 You are an expert technical interviewer.
 

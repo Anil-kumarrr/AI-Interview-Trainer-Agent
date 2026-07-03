@@ -9,7 +9,7 @@ def show_sidebar():
 
         st.info("Version 1.0")
 
-        st.subheader("✅ Completed")
+        st.subheader("✅ Features")
 
         st.success("Resume Analysis")
         st.success("Skill Extraction")
