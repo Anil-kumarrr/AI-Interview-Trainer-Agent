@@ -55,6 +55,17 @@ Question 5:
 
 Evaluate the candidate.
 
+IMPORTANT RULES:
+
+- Evaluate only the answers actually written by the candidate.
+- Do not assume or imagine missing information.
+- If an answer is empty, give 0 marks for that question.
+- If an answer contains random characters, gibberish, repeated letters (e.g., "rrrrr", "asdfgh", "tttttt"), or meaningless text, give 0 marks for that question.
+- If an answer is irrelevant to the question, give 0 marks for that question.
+- Be a strict technical interviewer.
+- If most answers are meaningless or irrelevant, the overall score should be below 20/100.
+- Do not reward effort unless the answer demonstrates technical understanding.
+
 Provide the report in this format.
 
 ## Overall Score
