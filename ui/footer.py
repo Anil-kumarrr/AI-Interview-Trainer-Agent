@@ -9,7 +9,7 @@ def show_footer():
         """
         <div style="text-align:center;padding:20px;opacity:0.85">
 
-        ❤️ Developed by <b>  HEMALATHA  </b> •
+        ❤️ Developed by <b> ANIL KUMAR  </b> •
        
 
         <br><br>
